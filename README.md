@@ -15,4 +15,4 @@ Inspect the provided test CSV:
 uv run main.py data/test.csv
 ```
 
-The tool reports the row count, column count, column names, and a small preview of the first rows.
+The tool reports the row count, column count, column names, a small preview of the first rows, and missing-value counts and percentages by column.
