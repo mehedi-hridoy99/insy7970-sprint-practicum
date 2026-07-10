@@ -3,7 +3,7 @@
 Operating system: Windows
 Terminal used: Git Bash
 Codex tool used: Codex Desktop
-GitHub repository URL:
+GitHub repository URL: https://github.com/mehedi-hridoy99/insy7970-sprint-practicum.git
 
 ## Setup notes
 
@@ -57,9 +57,21 @@ The command still reported 262 rows, 19 columns, the column names, and preview r
 
 The Sprint 2 definition of done was met. The tool preserved the Sprint 1 output and added missing-value counts and percentages for each column. It also identified `closed_at` as the column with the most missing values. I reviewed `git status` and the diff before committing.
 
+Sprint 2 commit: `3c38d36` (`Implement sprint 2`)
+
 ## Workflow reflection
 
+Git helped me see and control changes one sprint at a time. Before each commit, I checked the status and diff so I could see what files changed and whether the changes matched the sprint goal.
+
+Starting with a problem statement and user requirements helped keep the work small. Codex had a clearer target because the sprint specs described what the user needed before the code was edited.
+
+`uv` helped because I could run the project with one repeatable command: `uv run main.py data/test.csv`. That made it easier to test the same behavior after each sprint.
+
+Before committing, I inspected the program output, the CSV row count, and the Git diff. In a third sprint, I would probably add better error handling for missing files or non-CSV files.
+
 ## Practicum feedback
+
+The most useful part of this practicum was practicing the full loop from requirements to spec, implementation, checking, and commit. The most confusing part was deciding how much detail to put in the sprint specs without making the tool too large for the assignment.
 
 ## Unresolved question
 
